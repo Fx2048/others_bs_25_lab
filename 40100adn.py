@@ -1,4 +1,5 @@
 import random
+# https://colab.research.google.com/drive/1uVRpUOdaUhmKGE6CibV9o8gt5gTKp0lu?usp=sharing
 
 def generar_complemento(base):
     """Complemento de una base de ADN"""
